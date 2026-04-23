@@ -1,0 +1,12 @@
+# 1. Menginstal git (jika belum punya)
+pkg install git -y
+
+# 2. Mengunduh repositori Anda
+git clone https://github.com/who921/Kali-os.git
+
+# 3. Masuk ke folder unduhan
+cd Kali-os
+
+# 4. Memberikan izin eksekusi dan menjalankan installer
+chmod +x install-kali.sh
+./install-kali.sh
